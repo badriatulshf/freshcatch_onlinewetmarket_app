@@ -1,0 +1,25 @@
+<resources>
+    <!-- Base application theme using AppCompat, inheriting from AppCompat.Light.NoActionBar -->
+    <style name="Theme.FreshCatch_IKanDuIt" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Light theme colors -->
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorPrimaryDark">@color/md_theme_light_primaryContainer</item>
+        <item name="colorAccent">@color/md_theme_light_secondary</item>
+
+        <!-- Dark theme colors -->
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="android:textColorPrimary">@color/md_theme_light_onPrimary</item>
+
+        <!-- Optional customizations for text, toolbar, etc. -->
+        <item name="android:statusBarColor">@color/md_theme_light_primary</item>
+    </style>
+
+    <!-- Add a dark theme variation if needed -->
+    <style name="Theme.FreshCatch_IKanDuIt.Dark" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_dark_primary</item>
+        <item name="colorPrimaryDark">@color/md_theme_dark_primaryContainer</item>
+        <item name="colorAccent">@color/md_theme_dark_secondary</item>
+        <item name="android:colorBackground">@color/md_theme_dark_background</item>
+        <item name="android:textColorPrimary">@color/md_theme_dark_onPrimary</item>
+    </style>
+</resources>
